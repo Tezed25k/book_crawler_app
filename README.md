@@ -10,8 +10,8 @@
 
 ## 🔗 Link Tautan Proyek
 
-- **Live Streamlit App:** [Akan diisi link Streamlit setelah deploy]
-- **Repository GitHub:** [Akan diisi link GitHub setelah publish]
+- **Live Streamlit App:** https://bookcrawlerapp-ugieaowgkq6ktm5ntmm5u6.streamlit.app
+- **Repository GitHub:** https://github.com/Tezed25k/book_crawler_app
 
 ## 🛠️ Deskripsi Singkat
 
